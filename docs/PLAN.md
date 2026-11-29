@@ -27,10 +27,10 @@ Each phase ends with full verification (`npm test && npm run typecheck && npm ru
 - **Session Handoff Checkpoint 1** → Launch fresh thread for Phase 3 & Phase 4.
 
 ## Phase 3 — Module 2: Mermaid Live Architecture Studio (`src/modules/mermaid-studio/`)
-- [ ] Built-in engineering template library (`templates.ts`: Microservices, Sequence, ER, State Machine, C4).
-- [ ] Mermaid render & export service (`renderer.ts`) with `classic` / `handDrawn` look and theme sync.
-- [ ] Interactive split studio (`MermaidWorkspace.tsx`) with pan/zoom canvas, template picker, syntax diagnostics, and SVG/PNG export.
-- [ ] Unit & integration tests + full verification + commit & push.
+- [x] Built-in engineering template library (`templates.ts`: Microservices, Sequence, ER, State Machine, C4).
+- [x] Mermaid render & export service (`renderer.ts`) with `classic` / `handDrawn` look and theme sync.
+- [x] Interactive split studio (`MermaidWorkspace.tsx`) with pan/zoom canvas, template picker, syntax diagnostics, and SVG/PNG export.
+- [x] Unit & integration tests + full verification + commit & push.
 
 ## Phase 4 — Module 3: Drag-and-Drop Flow Architecture Canvas (`src/modules/flow-canvas/`)
 - [ ] Component catalog (`catalog.ts`: Client, API Gateway, Service, Database, Redis, MQ, External).

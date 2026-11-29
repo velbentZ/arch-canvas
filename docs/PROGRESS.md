@@ -1,10 +1,10 @@
 # ArchCanvas Progress Log
 
 ## Current Status
-- **Active Phase**: Phase 3 (Module 2: Mermaid Live Architecture Studio) — Ready for Handoff Checkpoint 1
-- **Last Completed Phase**: Phase 2 (Module 1: JSON / YAML Crack Engine & Interactive Graph)
+- **Active Phase**: Phase 4 (Module 3: Drag-and-Drop Flow Architecture Canvas)
+- **Last Completed Phase**: Phase 3 (Module 2: Mermaid Live Architecture Studio)
 - **GitHub Remote**: `https://github.com/velbentZ/arch-canvas` (branch `main`, synced)
-- **Verification Gate**: `npm test && npm run typecheck && npm run build` — **GREEN** (7 test files, 56/56 tests passing, 0 TS errors, clean Vite production build)
+- **Verification Gate**: `npm test && npm run typecheck && npm run build` — **GREEN** (10 test files, 103/103 tests passing, 0 TS errors, clean Vite production build)
 
 ## Completed Milestones
 1. **Phase 0 (`3ed6384`) — Documentation, Toolchain & GitHub Setup**:
@@ -16,10 +16,15 @@
    - Implemented `src/components/` (`AppShell.tsx`, `TopBar.tsx`, native `<dialog>` `ProjectModal.tsx`, `ToastViewport.tsx`).
    - Followed `modern-web-guidance` for `<meta name="color-scheme">` tri-state theming, native `<dialog>` with `closedby="any"` fallback, and standard CSS scrollbars.
    - Added Node 26 + jsdom `localStorage` polyfill in `src/test/setup.ts`.
-3. **Phase 2 (Module 1: JSON / YAML Crack — `src/modules/json-crack/`)**:
+3. **Phase 2 (`4c2c247`) — Module 1: JSON / YAML Crack (`src/modules/json-crack/`)**:
    - Pure engine (`parser.ts`, `layout.ts`, `search.ts`, `types.ts`) implemented with Codex (`gpt-6.2-sol`): JSON/YAML auto-detection & bidirectional conversion, line/column syntax diagnostics, canonical RFC JSONPath builder, Dagre `LR`/`TB` layout, subtree collapse/expand with `hiddenDescendantCount`, and case-insensitive graph search.
    - Interactive UI (`JsonCrackWorkspace.tsx`, `JsonCodeEditor.tsx`, `JsonNodeCard.tsx`, `JsonToolbar.tsx`) wired into `AppShell.tsx`: click-to-copy JSONPath with toast, search match highlighting & auto-centering (with auto-expand when match is hidden), collapse/expand controls, sample presets (Cloud JSON, Kubernetes YAML), PNG/SVG export.
    - Verified with 43 engine unit tests + 2 workspace integration tests (56 total tests across 7 files, zero warnings).
+4. **Phase 3 — Module 2: Mermaid Live Architecture Studio (`src/modules/mermaid-studio/`)**:
+   - Curated template library (`templates.ts`, 9 unit tests) with 5 Mermaid v11 engineering templates: Microservices Architecture, OAuth2 & JWT Auth Sequence, E-Commerce Domain ER, Order Lifecycle State Machine, and C4 System Context.
+   - Pure render & export engine (`renderer.ts`, 37 unit tests, implemented with Codex `gpt-6.2-sol`): diagram type detection, line/column syntax diagnostics, serialized `classic`/`handDrawn` + light/dark rendering, targeted SVG sanitization preserving Mermaid styles/labels, and SVG/high-DPI PNG export.
+   - Interactive split studio (`MermaidWorkspace.tsx`, `MermaidEditorPane.tsx`, `MermaidPreviewCanvas.tsx`) + accessible toolbar roving-tabindex fallback (`src/core/toolbar.ts`) wired into `AppShell.tsx`: debounced live rendering, retaining last valid diagram during syntax edits, pointer drag-pan + wheel/button zoom + double-click reset, template picker, copy code, and SVG/PNG export.
+   - Verified with 46 unit tests + 1 workspace integration test (103 total tests across 10 files).
 
 ## Next Immediate Steps (Checkpoint 1 Handoff)
 1. **Phase 3 — Module 2: Mermaid Live Architecture Studio (`src/modules/mermaid-studio/`)**:

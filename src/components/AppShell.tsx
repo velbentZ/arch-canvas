@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useWorkbench } from '../core/store';
 import type { WorkspaceMode } from '../core/types';
 import { JsonCrackWorkspace } from '../modules/json-crack/JsonCrackWorkspace';
+import { MermaidWorkspace } from '../modules/mermaid-studio/MermaidWorkspace';
 import { ProjectModal } from './ProjectModal';
 import { ToastViewport } from './ToastViewport';
 import { TopBar } from './TopBar';
@@ -38,6 +39,8 @@ export function AppShell() {
       <main className="relative flex min-h-0 flex-1 overflow-hidden">
         {doc.activeMode === 'json-crack' ? (
           <JsonCrackWorkspace />
+        ) : doc.activeMode === 'mermaid-studio' ? (
+          <MermaidWorkspace />
         ) : (
           <section
             aria-label={meta.title}

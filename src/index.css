@@ -160,3 +160,75 @@ dialog.ac-dialog::backdrop {
 .react-flow__attribution {
   display: none;
 }
+
+/* Accessible Toolbar Controls (Modern Web Guidance) */
+.ac-toolbar-btn {
+  min-inline-size: 28px;
+  min-block-size: 28px;
+  background: var(--bg-elevated);
+  border-color: var(--border-subtle);
+  color: var(--text-primary);
+}
+
+@media (pointer: coarse) {
+  .ac-toolbar-btn {
+    min-inline-size: 40px;
+    min-block-size: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ac-toolbar-btn,
+  .ac-chip {
+    transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  }
+}
+
+@media (hover: hover) {
+  .ac-toolbar-btn:hover:not([aria-disabled="true"]) {
+    background: var(--bg-subtle);
+    border-color: var(--border-strong);
+  }
+}
+
+.ac-toolbar-btn:focus-visible,
+.ac-chip:focus-visible {
+  outline: 2px solid var(--ring-accent);
+  outline-offset: 2px;
+}
+
+.ac-toolbar-btn[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  box-shadow: inset 0 0 0 1px var(--accent-primary);
+}
+
+.ac-toolbar-btn[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ac-toolbar-sep {
+  display: inline-block;
+  align-self: stretch;
+  inline-size: 0;
+  min-block-size: 18px;
+  border-inline-start: 1px solid var(--border-subtle);
+  margin-inline: 2px;
+}
+
+@media (forced-colors: active) {
+  .ac-toolbar-btn {
+    border-color: ButtonText;
+    color: ButtonText;
+  }
+  .ac-toolbar-btn[aria-pressed="true"] {
+    background: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+  .ac-toolbar-sep {
+    border-inline-start-color: ButtonText;
+  }
+}
