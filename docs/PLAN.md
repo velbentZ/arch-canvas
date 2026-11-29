@@ -40,7 +40,7 @@ Each phase ends with full verification (`npm test && npm run typecheck && npm ru
 - **Session Handoff Checkpoint 2** → Launch fresh thread for Phase 5 & Final Polish.
 
 ## Phase 5 — Module 4: AI & Offline Heuristic Diagram Assistant + Final Polish (`src/modules/ai-diagram/`)
-- [ ] Offline heuristic parser (`heuristics.ts`: directory trees, TypeScript interfaces/types, arrow architecture specs).
-- [ ] Browser-local OpenAI-compatible API client (`client.ts`) & prompt templates (`prompt.ts`).
-- [ ] Interactive AI studio (`AiDiagramWorkspace.tsx`) with local settings, offline mode, preview, and one-click load into Mermaid Studio or Flow Canvas.
-- [ ] Final UX polish, full `README.md` documentation, end-to-end test suite, build verification, and final GitHub push.
+- [x] Offline heuristic parser (`heuristics.ts`, `typescriptDiagram.ts`: directory trees, TypeScript interfaces/types/classes/enums, arrow architecture specs).
+- [x] Browser-local OpenAI-compatible API client (`client.ts`) & prompt templates/extractors (`prompt.ts`).
+- [x] Interactive AI studio (`AiDiagramWorkspace.tsx`, `AiApiConfigPanel.tsx`, `AiResultPreview.tsx`) with local settings, offline mode, live preview, and one-click load into Mermaid Studio or Flow Canvas.
+- [x] Final UX polish, full `README.md` documentation, end-to-end test suite, build verification, and final GitHub push.
