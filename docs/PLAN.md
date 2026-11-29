@@ -18,12 +18,12 @@ Each phase ends with full verification (`npm test && npm run typecheck && npm ru
 - [x] Unit & component integration tests + full verification + commit & push.
 
 ## Phase 2 — Module 1: JSON / YAML Crack Engine & Interactive Graph (`src/modules/json-crack/`)
-- [ ] Pure JSON/YAML auto-detect, format conversion, error diagnostics, and graph transformer with canonical JSONPath (`parser.ts`).
-- [ ] Pure Dagre `LR`/`TB` layout engine with collapse/expand subtree filtering (`layout.ts`).
-- [ ] Pure search & match-navigation engine (`search.ts`).
-- [ ] Interactive UI: `JsonCrackWorkspace.tsx`, `JsonCodeEditor.tsx`, `JsonNodeCard.tsx`, `JsonToolbar.tsx`.
-- [ ] Features: JSON/YAML toggle & format, collapse/expand nodes, search highlight + focus centering, click-to-copy JSONPath, export PNG/SVG.
-- [ ] Unit & integration tests + full verification + commit & push.
+- [x] Pure JSON/YAML auto-detect, format conversion, error diagnostics, and graph transformer with canonical JSONPath (`parser.ts`).
+- [x] Pure Dagre `LR`/`TB` layout engine with collapse/expand subtree filtering (`layout.ts`).
+- [x] Pure search & match-navigation engine (`search.ts`).
+- [x] Interactive UI: `JsonCrackWorkspace.tsx`, `JsonCodeEditor.tsx`, `JsonNodeCard.tsx`, `JsonToolbar.tsx`.
+- [x] Features: JSON/YAML toggle & format, collapse/expand nodes, search highlight + focus centering, click-to-copy JSONPath, export PNG/SVG.
+- [x] Unit & integration tests + full verification + commit & push.
 - **Session Handoff Checkpoint 1** → Launch fresh thread for Phase 3 & Phase 4.
 
 ## Phase 3 — Module 2: Mermaid Live Architecture Studio (`src/modules/mermaid-studio/`)
