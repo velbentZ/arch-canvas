@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useWorkbench } from '../core/store';
 import type { WorkspaceMode } from '../core/types';
+import { FlowCanvasWorkspace } from '../modules/flow-canvas/FlowCanvasWorkspace';
 import { JsonCrackWorkspace } from '../modules/json-crack/JsonCrackWorkspace';
 import { MermaidWorkspace } from '../modules/mermaid-studio/MermaidWorkspace';
 import { ProjectModal } from './ProjectModal';
@@ -41,6 +42,8 @@ export function AppShell() {
           <JsonCrackWorkspace />
         ) : doc.activeMode === 'mermaid-studio' ? (
           <MermaidWorkspace />
+        ) : doc.activeMode === 'flow-canvas' ? (
+          <FlowCanvasWorkspace />
         ) : (
           <section
             aria-label={meta.title}

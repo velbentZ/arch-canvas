@@ -33,10 +33,10 @@ Each phase ends with full verification (`npm test && npm run typecheck && npm ru
 - [x] Unit & integration tests + full verification + commit & push.
 
 ## Phase 4 — Module 3: Drag-and-Drop Flow Architecture Canvas (`src/modules/flow-canvas/`)
-- [ ] Component catalog (`catalog.ts`: Client, API Gateway, Service, Database, Redis, MQ, External).
-- [ ] Pure Dagre auto-layout (`layout.ts`) & React Flow → Mermaid exporter (`toMermaid.ts`).
-- [ ] Interactive canvas (`FlowCanvasWorkspace.tsx`, `ArchNode.tsx`, `NodeInspector.tsx`) with drag-to-add, connect edges, edit node/edge labels & styles, auto-align, export Mermaid/PNG/SVG, and "Send to Mermaid Studio".
-- [ ] Unit & integration tests + full verification + commit & push.
+- [x] Component catalog (`catalog.ts`: Client, API Gateway, Service, Database, Redis, MQ, External).
+- [x] Pure Dagre auto-layout (`layout.ts`) & React Flow → Mermaid exporter (`toMermaid.ts`).
+- [x] Interactive canvas (`FlowCanvasWorkspace.tsx`, `ArchNode.tsx`, `NodeInspector.tsx`) with drag-to-add, connect edges, edit node/edge labels & styles, auto-align, export Mermaid/PNG/SVG, and "Send to Mermaid Studio".
+- [x] Unit & integration tests + full verification + commit & push.
 - **Session Handoff Checkpoint 2** → Launch fresh thread for Phase 5 & Final Polish.
 
 ## Phase 5 — Module 4: AI & Offline Heuristic Diagram Assistant + Final Polish (`src/modules/ai-diagram/`)
