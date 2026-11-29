@@ -9,13 +9,13 @@ Each phase ends with full verification (`npm test && npm run typecheck && npm ru
 - [x] Create GitHub repo `velbentZ/arch-canvas` and push initial scaffold.
 
 ## Phase 1 — Core Data Model, Persistence, Theme & Workbench Shell (`src/core/`, `src/components/`)
-- [ ] Unified document types & default sample project (`src/core/types.ts`, `src/core/defaults.ts`).
-- [ ] LocalStorage persistence & `.archcanvas.json` import/export validation (`src/core/storage.ts`).
-- [ ] Modern `<meta name="color-scheme">` tri-state theme controller (`src/core/theme.ts`).
-- [ ] Shared export/clipboard utilities (`src/core/exportUtils.ts`).
-- [ ] Workbench store with autosave, toast queue, and cross-module bridges (`src/core/store.tsx`).
-- [ ] Polished AppShell, TopBar mode switcher, native `<dialog>` Project/Settings modal, and ToastViewport.
-- [ ] Unit & component integration tests + full verification + commit & push.
+- [x] Unified document types & default sample project (`src/core/types.ts`, `src/core/defaults.ts`).
+- [x] LocalStorage persistence & `.archcanvas.json` import/export validation (`src/core/storage.ts`).
+- [x] Modern `<meta name="color-scheme">` tri-state theme controller (`src/core/theme.ts`).
+- [x] Shared export/clipboard utilities (`src/core/exportUtils.ts`).
+- [x] Workbench store with autosave, toast queue, and cross-module bridges (`src/core/store.tsx`).
+- [x] Polished AppShell, TopBar mode switcher, native `<dialog>` Project/Settings modal, and ToastViewport.
+- [x] Unit & component integration tests + full verification + commit & push.
 
 ## Phase 2 — Module 1: JSON / YAML Crack Engine & Interactive Graph (`src/modules/json-crack/`)
 - [ ] Pure JSON/YAML auto-detect, format conversion, error diagnostics, and graph transformer with canonical JSONPath (`parser.ts`).
